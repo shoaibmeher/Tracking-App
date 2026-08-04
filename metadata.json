@@ -1,0 +1,6 @@
+{
+  "name": "November Goal Tracker & Daily Execution Hub",
+  "description": "Daily productivity, skill development, video challenge, and client outreach tracker toward the Dream Bike Fund.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
